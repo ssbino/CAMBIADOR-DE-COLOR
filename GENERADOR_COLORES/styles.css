@@ -1,0 +1,41 @@
+body{
+    /* Centra el contenido vertical y horizontalmente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ocupa toda la altura de la vista */
+    margin: 0;
+    
+    /* 🎨 Color inicial y transición suave para el cambio */
+    background-color: #f1f5f8; 
+    transition: background-color 0.3s ease; 
+    font-family: sans-serif;
+}
+.container{
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#color-container{
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333; /* Color oscuro para el texto */
+}
+
+#cambio{
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.1s; /* Pequeña transición al pasar el mouse */
+}
+
+#cambio:hover {
+    background-color: #555;
+}
